@@ -12,11 +12,13 @@ Some performance numbers based on symbol mode.
 | `SVGLIB`       | 2m44s  |
 | `RSVG`         | 20s    |
 
+
 #### Windows
 
 | Raster Engine  | Sample Time |
 | -------------  | -------------: |
 | `INKSCAPE`     | 12m19s  |
+| `SVGLIB`       | TBD    |
 | `IMAGEMAGICK`  | 1m28s  |
 
 ### Features
