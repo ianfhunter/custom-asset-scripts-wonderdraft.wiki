@@ -5,25 +5,27 @@ Some performance numbers based on symbol mode.
 
 #### Linux
 
-| Raster Engine | Sample Time |
-| ------------- | -------------: |
-| `CAIROSVG`  | 22s  |
-| `CAIRO + RSVG`  | TBD  |
-| `SVGLIB`  | 2m44s  |
+| Raster Engine  | Sample Time |
+| -------------  | -------------: |
+| `CAIROSVG`     | 22s  |
+| `CAIRO + RSVG` | TBD  |
+| `SVGLIB`       | 2m44s  |
+| `RSVG`         | 20s    |
 
 #### Windows
 
-| Raster Engine | Sample Time |
-| ------------- | -------------: |
-| `INKSCAPE`  | 12m19s  |
+| Raster Engine  | Sample Time |
+| -------------  | -------------: |
+| `INKSCAPE`     | 12m19s  |
 | `IMAGEMAGICK`  | 1m28s  |
 
 ### Features
 
-| Raster Engine  | Transparency | Thresholding Dimensions |
+| Raster Engine  | Transparency  | Thresholding Dimensions |
 | -------------  | ------------- | ------------- |
-| `CAIROSVG`     | Yes           |  ?
-| `CAIRO + RSVG` | TBD           |  ?
-| `SVGLIB`       | Partial(TBI)  |  ?
-| `INKSCAPE`     | Yes           |  ?
-| `IMAGEMAGICK`  | Yes           |  Yes
+| `CAIROSVG`     | Yes           |  ? |
+| `CAIRO + RSVG` | ?             |  ? |
+| `SVGLIB`       | Partial(TBI)  |  ? |
+| `INKSCAPE`     | Yes           |  ? |
+| `IMAGEMAGICK`  | Yes           | Yes |
+| `RSVG`         | ?             | ?
