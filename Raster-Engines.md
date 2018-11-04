@@ -27,7 +27,7 @@ Some performance numbers based on symbol mode.
 | -------------  | ------------- | ------------- |
 | `CAIROSVG`     | Yes           |  ? |
 | `CAIRO + RSVG` | ?             |  ? |
-| `SVGLIB`       | Partial(TBI)  |  ? |
+| `SVGLIB`       | No            |  ? |
 | `INKSCAPE`     | Yes           |  ? |
 | `IMAGEMAGICK`  | Yes           | Yes |
-| `RSVG`         | ?             | ?
+| `RSVG`         | Yes             | ?
