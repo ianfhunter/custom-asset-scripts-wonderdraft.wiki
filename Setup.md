@@ -7,9 +7,9 @@ For the imagemagick engine (windows), download here http://www.imagemagick.org/s
 
 ### Required Python packages
 
-tqdm - https://pypi.org/project/tqdm/  
-svglib ver 0.9.0 Beta - https://pypi.org/project/svglib/  
-pycairo - https://pypi.org/project/pycairo/  
+**tqdm** - https://pypi.org/project/tqdm/  
+**svglib _ver 0.9.0 Beta_** - https://pypi.org/project/svglib/  
+**pycairo** - https://pypi.org/project/pycairo/  
 
 ### Switching Render Engines
 
