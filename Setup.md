@@ -5,6 +5,12 @@ You can install using requirements.txt and pip3
 
 For the imagemagick engine (windows), download here http://www.imagemagick.org/script/download.php#windows
 
+### Required Python packages
+
+tqdm - https://pypi.org/project/tqdm/
+svglib ver 0.9.0 Beta - https://pypi.org/project/svglib/
+pycairo - https://pypi.org/project/pycairo/
+
 ### Switching Render Engines
 
 A default is set for both Windows and Unix, but you may wish to change this for performance or other feature reasons.
