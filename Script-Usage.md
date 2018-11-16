@@ -1,3 +1,5 @@
+```Note: All folders references are within the installation folder```
+
 ## Generate Color Permutations of a SVG
 
 This script generates different SVGs based on an original and some given color schemes. 
