@@ -18,3 +18,10 @@ Tip #2: The script assumes that the colors you want to swap out are #cf211b #64c
 This script generates trees or symbols for Wonderdraft from the svgs produced with the previous script.
 Outputs in 'trees' or 'symbols' accordingly.
 
+## Prepare City Map for Wonderdraft
+ * Create a map here: https://watabou.itch.io/medieval-fantasy-city-generator
+ * Export > SVG
+ ** Two Options
+   * Place into templates/ folder and generate some color variants with the other script
+   * Place directly into svg_output
+ * Run the script and it will produce a png for you to import in your symbols folder
